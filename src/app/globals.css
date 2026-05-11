@@ -1,0 +1,11 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  background: #faf7f4;
+  color: #222;
+}
+input, button, textarea { font-family: inherit; }
+button { cursor: pointer; }
+::-webkit-scrollbar { display: none; }
+textarea { resize: vertical; }
